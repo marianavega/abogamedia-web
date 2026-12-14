@@ -30,32 +30,7 @@ export default function Navbar({ onOpenModal, onCloseModals, onOpenBooking }) {
             handleNavAction(onCloseModals);
           }}
         >
-          <svg
-            width="42"
-            height="42"
-            viewBox="0 0 64 64"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true"
-          >
-            <circle
-              cx="32"
-              cy="32"
-              r="24"
-              stroke="#899E86"
-              strokeWidth="3.5"
-              strokeDasharray="110 40"
-              strokeLinecap="round"
-            />
-            <path
-              d="M35 16C25.6112 16 18 23.6112 18 33C18 42.3888 25.6112 50 35 50"
-              stroke="#284457"
-              strokeWidth="4.2"
-              strokeLinecap="round"
-            />
-            <circle cx="32" cy="33" r="4.5" fill="#284457" />
-          </svg>
-          <span className="brand-name">abogamedia.cl</span>
+          <img scr="/logo.png" alt="abogamedia.cl" />       
         </a>
 
         <div className="nav-right">
